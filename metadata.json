@@ -1,0 +1,7 @@
+{
+  "name": "WORKFLOW AI",
+  "description": "An advanced web application showcasing a suite of Gemini API features, including a multi-modal chatbot for image analysis, a conversational voice assistant with low-latency responses, a standard text-based chatbot, and a powerful video generator using Veo.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
